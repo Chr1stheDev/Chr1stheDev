@@ -1,6 +1,6 @@
 ## Kristi Çoma
 
-Python automation engineer in Tirana, Albania. I build scrapers that get through bot protection, data pipelines that keep running unattended, and AI agent apps in TypeScript. Full-time freelancer on Upwork, Rising Talent with a 5.0 rating.
+Python automation engineer in Tirana, Albania. I build scrapers that get through bot protection, data pipelines that keep running unattended, and AI agent apps in TypeScript. Full-time freelancer on Upwork, Top Rated with 100% Job Success.
 
 Portfolio: [chr1sthedev.github.io/portfolio](https://chr1sthedev.github.io/portfolio/)
 
